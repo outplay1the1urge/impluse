@@ -5,7 +5,7 @@ Pick how you feel and how much time you have, get a small good deed that fits, a
 **Live app:** https://outplay1the1urge.github.io/impulse/
 
 ## How it works
-- One static web page (`index.html`) plus Earth textures for the World globe (`textures/`).
+- One static web page (`index.html`); the Earth images for the World globe are built into it.
 - No accounts, no server, no database: your stars are stored only in your own browser.
 - The World tab shows example figures, not live data.
 
